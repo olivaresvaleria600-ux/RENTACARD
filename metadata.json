@@ -1,0 +1,6 @@
+{
+  "name": "Rentacard Trujillo",
+  "description": "Alquiler de autos premium y guías turísticas en Trujillo, Perú. Explora Huanchaco, Chan Chan y las Huacas con confort.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

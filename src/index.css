@@ -1,0 +1,271 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,300..900;1,300..900&family=Plus+Jakarta+Sans:wght@300..800&family=JetBrains+Mono:wght@400;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Anybody", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  /* Striking Electric Blue & Obsidian Black Palette (Fuerza y Seguridad) */
+  --color-brand-bg: #050811;       /* Deep obsidian midnight black */
+  --color-brand-surface: #0b1222;  /* Armored dark navy-slate for cards */
+  --color-brand-orange: #2563eb;   /* Striking Royal / Electric Blue primary */
+  --color-brand-orange-hover: #3b82f6;
+  --color-brand-dark: #ffffff;     /* Crisp white for text */
+  --color-brand-muted: #94a3b8;    /* Cool metallic slate for secondary text */
+  --color-brand-accent: #38bdf8;   /* Electric Cyan Blue accent */
+}
+
+@layer base {
+  body {
+    background-color: #050811 !important;
+    color: #ffffff !important;
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* --- STRIKING ELECTRIC BLUE & BLACK THEME OVERRIDES --- */
+
+/* App background */
+.bg-\[\#fdfaf6\] {
+  background-color: #050811 !important;
+}
+.bg-\[\#fdfaf6\]\/95 {
+  background-color: rgba(5, 8, 17, 0.95) !important;
+}
+
+/* Container & Surface backgrounds */
+.bg-\[\#f7f1eb\] {
+  background-color: #09101f !important;
+}
+.bg-\[\#f1ede6\] {
+  background-color: #10192d !important;
+}
+.bg-white {
+  background-color: #0b1222 !important;
+}
+.bg-white\/95 {
+  background-color: rgba(11, 18, 34, 0.95) !important;
+}
+
+/* Brand Electric Blue backgrounds */
+.bg-\[\#ff4d00\] {
+  background: linear-gradient(135deg, #2563eb 0%, #0284c7 100%) !important;
+}
+.bg-\[\#ff4d00\]\/5 {
+  background-color: rgba(37, 99, 235, 0.08) !important;
+}
+.bg-\[\#ff4d00\]\/10 {
+  background-color: rgba(37, 99, 235, 0.14) !important;
+}
+.bg-\[\#ff4d00\]\/15 {
+  background-color: rgba(37, 99, 235, 0.2) !important;
+}
+.bg-\[\#ff4d00\]\/20 {
+  background-color: rgba(37, 99, 235, 0.25) !important;
+}
+.bg-\[\#ffaa00\]\/10 {
+  background-color: rgba(56, 189, 248, 0.14) !important;
+}
+.bg-amber-50,
+.bg-emerald-50 {
+  background-color: rgba(14, 28, 54, 0.85) !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+}
+.text-emerald-800,
+.text-emerald-900,
+.text-amber-800,
+.text-amber-900 {
+  color: #38bdf8 !important;
+}
+.bg-\[\#fcf8f2\] {
+  background-color: #070c18 !important;
+}
+svg rect[fill="#faf5ee"] {
+  fill: #070c18 !important;
+}
+svg rect[fill="#f1ece5"] {
+  fill: #0f172a !important;
+  stroke: rgba(56, 189, 248, 0.2) !important;
+}
+svg path[stroke="#ebdcd0"] {
+  stroke: #1e293b !important;
+}
+svg path[stroke="#9a8a7c"] {
+  stroke: rgba(56, 189, 248, 0.35) !important;
+}
+
+/* Deep obsidian dark surfaces */
+.bg-\[\#1e1b18\] {
+  background-color: #070b16 !important;
+}
+
+/* Buttons & interactive states - crisp white text on strong royal/electric blue */
+button.bg-\[\#ff4d00\], 
+a.bg-\[\#ff4d00\], 
+.bg-\[\#ff4d00\] > button,
+button#btn-finalize-booking,
+button#btn-submit-contact-form,
+button#btn-confirm-booking-intent,
+button#btn-call-mobile {
+  color: #ffffff !important;
+  font-weight: 800 !important;
+  box-shadow: 0 8px 24px -6px rgba(37, 99, 235, 0.5) !important;
+}
+
+/* Hover background colors */
+.hover\:bg-\[\#e03e00\]:hover {
+  background: linear-gradient(135deg, #1d4ed8 0%, #0369a1 100%) !important;
+}
+.hover\:bg-\[\#ff4d00\]:hover {
+  background: linear-gradient(135deg, #2563eb 0%, #0284c7 100%) !important;
+  color: #ffffff !important;
+}
+.hover\:bg-\[\#ff4d00\]\/10:hover {
+  background-color: rgba(56, 189, 248, 0.15) !important;
+}
+.hover\:bg-\[\#ebdcd0\]:hover {
+  background-color: rgba(56, 189, 248, 0.18) !important;
+}
+
+/* Text Colors */
+.text-\[\#1e1b18\] {
+  color: #ffffff !important;
+}
+.text-\[\#7c7267\] {
+  color: #94a3b8 !important;
+}
+.text-\[\#ff4d00\] {
+  color: #38bdf8 !important;
+}
+.text-\[\#ffaa00\] {
+  color: #60a5fa !important;
+}
+.text-transparent {
+  color: transparent !important;
+}
+.text-\[\#7b5500\] {
+  color: #38bdf8 !important;
+}
+.hover\:text-\[\#1e1b18\]:hover {
+  color: #ffffff !important;
+}
+
+/* Hover and active text colors */
+.hover\:text-\[\#ff4d00\]:hover,
+.group-hover\:text-\[\#ff4d00\]:hover,
+.group:hover .group-hover\:text-\[\#ff4d00\] {
+  color: #38bdf8 !important;
+}
+
+/* Borders */
+.border-\[\#ebdcd0\] {
+  border-color: rgba(56, 189, 248, 0.18) !important;
+}
+.border-\[\#ebdcd0\]\/30 {
+  border-color: rgba(56, 189, 248, 0.08) !important;
+}
+.border-\[\#ebdcd0\]\/40 {
+  border-color: rgba(56, 189, 248, 0.12) !important;
+}
+.border-\[\#ebdcd0\]\/50 {
+  border-color: rgba(56, 189, 248, 0.15) !important;
+}
+.border-\[\#ebdcd0\]\/60 {
+  border-color: rgba(56, 189, 248, 0.18) !important;
+}
+.border-\[\#ebdcd0\]\/80 {
+  border-color: rgba(56, 189, 248, 0.25) !important;
+}
+.border-\[\#f1ede6\] {
+  border-color: rgba(56, 189, 248, 0.12) !important;
+}
+.border-\[\#ff4d00\],
+.border-\[\#ff4d00\]\/80 {
+  border-color: #2563eb !important;
+}
+.hover\:border-\[\#ff4d00\]:hover {
+  border-color: #38bdf8 !important;
+}
+
+/* Interactive form inputs */
+input, textarea, select {
+  background-color: #070d19 !important;
+  color: #ffffff !important;
+  border-color: rgba(56, 189, 248, 0.22) !important;
+}
+input:focus, textarea:focus, select:focus {
+  border-color: #38bdf8 !important;
+  box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2) !important;
+  outline: none !important;
+}
+
+/* Range input style customization */
+input[type="range"]#filter-price-slider,
+input[type="range"] {
+  background-color: #1e293b !important;
+  accent-color: #2563eb !important;
+}
+
+/* Special styling for map items in RoutesGuides.tsx */
+.bg-white.p-4.rounded-2xl.border.transition-all {
+  background-color: #09101f !important;
+}
+
+/* Ticket cutouts on Benefits.tsx */
+.bg-\[\#fdfaf6\].hidden.md\:block {
+  background-color: #050811 !important;
+}
+
+/* Custom Catalog Hero Gradient Override */
+.bg-gradient-to-br.from-\[\#1e1b18\].to-\[\#aa3000\] {
+  background-image: linear-gradient(135deg, #040814 0%, #0c1e42 55%, #1d4ed8 100%) !important;
+  border: 1px solid rgba(56, 189, 248, 0.35) !important;
+  box-shadow: 0 20px 45px -15px rgba(37, 99, 235, 0.35) !important;
+}
+
+/* Benefits Banner callout */
+#benefits-banner-callout {
+  background: linear-gradient(135deg, #09152e 0%, #1d4ed8 100%) !important;
+  border: 1px solid rgba(56, 189, 248, 0.35) !important;
+  color: #ffffff !important;
+}
+#benefits-banner-callout h2, 
+#benefits-banner-callout p, 
+#benefits-banner-callout div {
+  color: #ffffff !important;
+}
+
+/* Success receipt top strip gradient mapping */
+.bg-gradient-to-r.from-\[\#ff4d00\].via-amber-500.to-\[\#ff4d00\] {
+  background-image: linear-gradient(to right, #2563eb, #38bdf8, #2563eb) !important;
+}
+
+/* Success modal receipt frame */
+#booking-success-card {
+  background-color: #0b1222 !important;
+  border-color: rgba(56, 189, 248, 0.3) !important;
+}
+#booking-success-card h3,
+#booking-success-card p,
+#booking-success-card span {
+  color: #ffffff !important;
+}
+#booking-success-card .text-\[\#7c7267\] {
+  color: #94a3b8 !important;
+}
+#booking-success-card .text-\[\#1e1b18\] {
+  color: #ffffff !important;
+}
+#booking-success-card .bg-\[\#fdfaf6\] {
+  background-color: #060a14 !important;
+}
+
+/* Scrollbar customization */
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: #1e3a8a;
+}
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: #2563eb;
+}
